@@ -1,0 +1,17 @@
+project:
+  name: FlowCast
+  version: 1.0.0
+  random_seed: 42
+data:
+  traffic: data/raw/traffic_sensor_log.csv
+  weather: data/raw/weather_observations.csv
+  calendar: data/raw/calendar_events.csv
+  processed: artifacts/processed/flowcast_features.csv
+  test_fraction: 0.15
+  validation_fraction: 0.15
+model:
+  sequence_length: 48
+  epochs: 12
+  batch_size: 256
+  hidden_size: 32
+  max_train_rows: 120000

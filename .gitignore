@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+artifacts/models/*
+artifacts/processed/*
+artifacts/reports/*
+!artifacts/**/.gitkeep
+.streamlit/secrets.toml
